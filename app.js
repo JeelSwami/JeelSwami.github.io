@@ -46,13 +46,13 @@
       ],
       journey: "Path",
       phases: [
-        ["2013 – 2018", "Physics at Gujarat University", "BSc with distinction and MSc, both in physics. First density functional theory project on phonons in iridium and rhodium, a visiting stay at the Physical Research Laboratory on atmospheric data, and the SAFAR emission campaign, where I led a field team of 18 and received the Best Performance Award."],
-        ["2015 – 2019", "Founder on the side", "Co-founded a fashion design startup in Ahmedabad: client work, budgets and inventory, exhibitions and fashion shows."],
-        ["2018 – 2024", "Doctorate at IITRAM", "Electronic and magnetic properties of chromium-based perovskites, modelled from first principles and validated in the laboratory, with collaboration visits to IIT Jodhpur. Three years as teaching assistant. Graded Excellent, 9.54 of 10."],
-        ["2022 – 2023", "Teaching and science outreach", "As project officer at the Vikram A. Sarabhai Community Science Centre I led a team of 30 that set up science centres in schools across Gujarat and trained teachers. Then guest lecturer at Silver Oak University and fixed-term assistant professor at the Indian Institute of Teachers Education."],
-        ["2024", "Research visits across India", "Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and molecular dynamics for R&D companies at the Indian Institute of Science."],
+        ["2026", "Evaluating AI", "At Mercor I evaluated how frontier language models reason on research-level physics and led a pod of 25 scientists."],
         ["2024 – 2026", "Postdoc in Germany", "University of Duisburg-Essen, on a university fellowship: density functional theory for oxide surfaces and interfaces in energy conversion, automated calculation campaigns on two HPC clusters, and FAIR research data."],
-        ["2026", "Evaluating AI", "At Mercor I evaluated how frontier language models reason on research-level physics and led a pod of 25 scientists."]
+        ["2024", "Research visits across India", "Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and molecular dynamics for R&D companies at the Indian Institute of Science."],
+        ["2022 – 2023", "Teaching and science outreach", "As project officer at the Vikram A. Sarabhai Community Science Centre I led a team of 30 that set up science centres in schools across Gujarat and trained teachers. Then guest lecturer at Silver Oak University and fixed-term assistant professor at the Indian Institute of Teachers Education."],
+        ["2018 – 2024", "Doctorate at IITRAM", "Electronic and magnetic properties of chromium-based perovskites, modelled from first principles and validated in the laboratory, with collaboration visits to IIT Jodhpur. Three years as teaching assistant. Graded Excellent, 9.54 of 10."],
+        ["2015 – 2019", "Founder on the side", "Co-founded a fashion design startup in Ahmedabad: client work, budgets and inventory, exhibitions and fashion shows."],
+        ["2013 – 2018", "Physics at Gujarat University", "BSc with distinction and MSc, both in physics. First density functional theory project on phonons in iridium and rhodium, a visiting stay at the Physical Research Laboratory on atmospheric data, and the SAFAR emission campaign, where I led a field team of 18 and received the Best Performance Award."]
       ],
       cv_title: "The full CV, one scan away",
       cv_text: "Scan the code with a phone camera, or follow the link. The CV is available in English and German and prints cleanly to PDF.",
@@ -100,13 +100,13 @@
       ],
       journey: "Werdegang",
       phases: [
-        ["2013 – 2018", "Physikstudium an der Gujarat University", "Bachelor mit Auszeichnung und Master, beide in Physik. Erstes Projekt mit Dichtefunktionaltheorie zu Phononen in Iridium und Rhodium, ein Gastaufenthalt am Physical Research Laboratory zu Atmosphärendaten und die SAFAR-Emissionskampagne, in der ich ein Feldteam von 18 Personen geleitet und den Best Performance Award erhalten habe."],
-        ["2015 – 2019", "Gründung nebenbei", "Mitgründung eines Modedesign-Start-ups in Ahmedabad: Kundenarbeit, Budget und Lager, Ausstellungen und Modenschauen."],
-        ["2018 – 2024", "Promotion am IITRAM", "Elektronische und magnetische Eigenschaften chrombasierter Perowskite, aus ersten Prinzipien modelliert und im Labor überprüft, mit Forschungsaufenthalten am IIT Jodhpur. Drei Jahre Lehrassistenz. Note Excellent, 9,54 von 10."],
-        ["2022 – 2023", "Lehre und Wissenschaftskommunikation", "Als Project Officer am Vikram A. Sarabhai Community Science Centre habe ich ein Team von 30 Personen geleitet, das Wissenschaftszentren an Schulen in ganz Gujarat aufgebaut und Lehrkräfte geschult hat. Danach Gastdozentur an der Silver Oak University und befristete Assistenzprofessur am Indian Institute of Teachers Education."],
-        ["2024", "Forschungsaufenthalte in Indien", "Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und Molekulardynamik für F&E-Unternehmen am Indian Institute of Science."],
+        ["2026", "KI-Evaluation", "Bei Mercor habe ich bewertet, wie führende Sprachmodelle bei Physikaufgaben auf Forschungsniveau argumentieren, und ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern geleitet."],
         ["2024 – 2026", "Postdoc in Deutschland", "Universität Duisburg-Essen, mit Universitätsstipendium: Dichtefunktionaltheorie für Oxidoberflächen und Grenzflächen in der Energieumwandlung, automatisierte Rechenkampagnen auf zwei HPC-Clustern und FAIR-Forschungsdaten."],
-        ["2026", "KI-Evaluation", "Bei Mercor habe ich bewertet, wie führende Sprachmodelle bei Physikaufgaben auf Forschungsniveau argumentieren, und ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern geleitet."]
+        ["2024", "Forschungsaufenthalte in Indien", "Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und Molekulardynamik für F&E-Unternehmen am Indian Institute of Science."],
+        ["2022 – 2023", "Lehre und Wissenschaftskommunikation", "Als Project Officer am Vikram A. Sarabhai Community Science Centre habe ich ein Team von 30 Personen geleitet, das Wissenschaftszentren an Schulen in ganz Gujarat aufgebaut und Lehrkräfte geschult hat. Danach Gastdozentur an der Silver Oak University und befristete Assistenzprofessur am Indian Institute of Teachers Education."],
+        ["2018 – 2024", "Promotion am IITRAM", "Elektronische und magnetische Eigenschaften chrombasierter Perowskite, aus ersten Prinzipien modelliert und im Labor überprüft, mit Forschungsaufenthalten am IIT Jodhpur. Drei Jahre Lehrassistenz. Note Excellent, 9,54 von 10."],
+        ["2015 – 2019", "Gründung nebenbei", "Mitgründung eines Modedesign-Start-ups in Ahmedabad: Kundenarbeit, Budget und Lager, Ausstellungen und Modenschauen."],
+        ["2013 – 2018", "Physikstudium an der Gujarat University", "Bachelor mit Auszeichnung und Master, beide in Physik. Erstes Projekt mit Dichtefunktionaltheorie zu Phononen in Iridium und Rhodium, ein Gastaufenthalt am Physical Research Laboratory zu Atmosphärendaten und die SAFAR-Emissionskampagne, in der ich ein Feldteam von 18 Personen geleitet und den Best Performance Award erhalten habe."]
       ],
       cv_title: "Der vollständige Lebenslauf, einen Scan entfernt",
       cv_text: "Code mit der Handykamera scannen oder dem Link folgen. Den Lebenslauf gibt es auf Deutsch und Englisch, und er lässt sich sauber als PDF drucken.",
