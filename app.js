@@ -1,32 +1,111 @@
 (function () {
   "use strict";
 
+  // Page text that isn't in the CV snapshot (content.js). The impact tiles
+  // follow the X-Y-Z pattern: the result, what it is measured by, and what
+  // was done to get there. Every number comes from the CV or a project README.
   var UI = {
     en: {
-      nav_work: "Projects", nav_path: "Experience", nav_skills: "Skills", nav_cv: "CV",
+      nav_impact: "Impact", nav_work: "Projects", nav_path: "Experience", nav_skills: "Skills", nav_cv: "CV",
       role_prefix: "Physicist (PhD) working on",
       roles: ["LLM evaluation", "scientific computing on HPC", "empirical machine learning"],
       cta_cv: "Read the full CV",
-      hint: "The background is a lattice of spins with alternating order, the kind of magnet I modelled in my PhD. Move the pointer to turn them, click to send a wave.",
-      stat_years: "years of computational research",
-      stat_pod: "scientists in the pod I led at Mercor",
-      stat_papers: "first-author papers",
-      stat_langs: "languages: English, German, Hindi, Gujarati",
+      hint: "The background is a lattice of spins with alternating order, the kind of magnet I modelled in my PhD. Move the pointer to turn them, click to send a wave, or raise the temperature until the order melts.",
+      temp: "Temperature",
+      impact: "Impact",
+      x: "Result", y: "Measured by", z: "By doing",
+      tiles: [
+        { n: 25, wide: true,
+          x: "Rose from subject-matter expert to pod lead at Mercor",
+          y: "2 promotions in 3 months, a pod of 25 scientists",
+          z: "Evaluated each step of frontier language models' reasoning on research-level physics and documented every review against fixed criteria." },
+        { n: 12,
+          x: "Brought new experts to independent output",
+          y: "12 experts onboarded",
+          z: "Line-by-line review of their first submissions." },
+        { n: 2,
+          x: "Shortened turnaround on large calculation campaigns",
+          y: "Thousands of calculations on 2 SLURM clusters",
+          z: "Automated input generation and post-processing in Python and pymatgen." },
+        { n: 3,
+          x: "Published first-author papers on correlated perovskite oxides",
+          y: "3 publications, PhD graded Excellent (9.54/10)",
+          z: "First-principles modelling, then synthesis and characterisation of the same materials in the lab." },
+        { n: 3,
+          x: "Ran first-principles projects on oxide catalysts and interfaces",
+          y: "3 projects: V-doped LaCoO3, WO3-x Magnéli phases, strained SrIrO3/SrTiO3",
+          z: "Coordinated between the experimental and computational groups." },
+        { n: 42, suffix: "/45", wide: true,
+          x: "Built German question answering over DFG and ERC documents with a measured error rate",
+          y: "Right passage in the top five for 42 of 45 questions, 0 of 50 answers with an unsupported claim",
+          z: "Multilingual vector search, answers with cited passages, 50 test questions." },
+        { n: 30,
+          x: "Set up community science centres across Gujarat",
+          y: "A team of 30",
+          z: "Led the team, drafted the agreements, managed budget and equipment." }
+      ],
+      also: "Also on the path",
+      stops: [
+        ["2024", "Research associate, Indian Institute of Science, Bangalore: consulting for R&D companies."],
+        ["2024", "Research intern, IIT Hyderabad: energy materials and grant proposals."],
+        ["2024", "Visiting researcher, Harish-Chandra Research Institute: analytical many-body methods for correlated systems."],
+        ["2017", "Visiting student, Physical Research Laboratory: boundary-layer height from atmospheric data in MATLAB."],
+        ["2016", "SAFAR emission inventory campaign, Ahmedabad: led a field team of 18 and received the Best Performance Award."],
+        ["2015 – 2019", "Co-founder of a fashion design startup: client work, market assessment and strategy."]
+      ],
       cv_title: "The full CV, one scan away",
       cv_text: "Scan the code with a phone camera, or follow the link. The CV is available in English and German and prints cleanly to PDF.",
       footer: "Plain HTML, CSS and JavaScript. No trackers, no cookies.",
       switch_to: "Deutsch", switch_label: "Diese Seite auf Deutsch lesen"
     },
     de: {
-      nav_work: "Projekte", nav_path: "Erfahrung", nav_skills: "Kenntnisse", nav_cv: "Lebenslauf",
-      role_prefix: "Physiker (Dr.) mit den Schwerpunkten",
+      nav_impact: "Wirkung", nav_work: "Projekte", nav_path: "Erfahrung", nav_skills: "Kenntnisse", nav_cv: "Lebenslauf",
+      role_prefix: "Physik (Dr.), Schwerpunkte:",
       roles: ["LLM-Evaluation", "wissenschaftliches Rechnen auf HPC", "empirisches maschinelles Lernen"],
       cta_cv: "Zum vollständigen Lebenslauf",
-      hint: "Der Hintergrund ist ein Gitter aus Spins mit wechselnder Ordnung, wie in den Magneten, die ich in meiner Promotion modelliert habe. Der Zeiger dreht sie, ein Klick löst eine Welle aus.",
-      stat_years: "Jahre rechnergestützte Forschung",
-      stat_pod: "Wissenschaftlerinnen und Wissenschaftler in meinem Team bei Mercor",
-      stat_papers: "Publikationen in Erstautorschaft",
-      stat_langs: "Sprachen: Englisch, Deutsch, Hindi, Gujarati",
+      hint: "Der Hintergrund ist ein Gitter aus Spins mit wechselnder Ordnung, wie in den Magneten, die ich in meiner Promotion modelliert habe. Der Zeiger dreht sie, ein Klick löst eine Welle aus, und mit steigender Temperatur schmilzt die Ordnung.",
+      temp: "Temperatur",
+      impact: "Wirkung",
+      x: "Ergebnis", y: "Gemessen an", z: "Durch",
+      tiles: [
+        { n: 25, wide: true,
+          x: "Bei Mercor von der Fachexpertise zur Leitung eines Teams aufgestiegen",
+          y: "2 Beförderungen in 3 Monaten, ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern",
+          z: "Jeden Argumentationsschritt führender Sprachmodelle an Physikaufgaben auf Forschungsniveau bewertet und nach festen Kriterien dokumentiert." },
+        { n: 12,
+          x: "Neue Fachleute bis zur selbstständigen Arbeit eingearbeitet",
+          y: "12 eingearbeitete Fachleute",
+          z: "Zeilenweise Durchsicht ihrer ersten Beiträge." },
+        { n: 2,
+          x: "Durchlaufzeiten großer Rechenkampagnen verkürzt",
+          y: "Tausende Rechnungen auf 2 SLURM-Clustern",
+          z: "Eingabeerzeugung und Auswertung in Python und pymatgen automatisiert." },
+        { n: 3,
+          x: "Publikationen in Erstautorschaft zu korrelierten Perowskitoxiden",
+          y: "3 Publikationen, Promotion mit der Note Excellent (9,54/10)",
+          z: "First-Principles-Modellierung, danach Synthese und Charakterisierung derselben Materialien im Labor." },
+        { n: 3,
+          x: "First-Principles-Projekte zu oxidischen Katalysatoren und Grenzflächen durchgeführt",
+          y: "3 Projekte: V-dotiertes LaCoO3, WO3-x-Magnéli-Phasen, verspanntes SrIrO3/SrTiO3",
+          z: "Zwischen den experimentellen und theoretischen Gruppen koordiniert." },
+        { n: 42, suffix: "/45", wide: true,
+          x: "Deutsches Frage-Antwort-System über DFG- und ERC-Dokumente mit gemessener Fehlerquote gebaut",
+          y: "Richtige Textstelle unter den ersten fünf Treffern bei 42 von 45 Fragen, 0 von 50 Antworten mit unbelegter Aussage",
+          z: "Mehrsprachige Vektorsuche, Antworten mit Belegstellen, 50 Testfragen." },
+        { n: 30,
+          x: "Wissenschaftszentren für die Öffentlichkeit in ganz Gujarat aufgebaut",
+          y: "Ein Team von 30 Personen",
+          z: "Team geleitet, Vereinbarungen entworfen, Budget und Ausstattung verwaltet." }
+      ],
+      also: "Weitere Stationen",
+      stops: [
+        ["2024", "Research Associate, Indian Institute of Science, Bangalore: Beratung von F&E-Unternehmen."],
+        ["2024", "Forschungspraktikum, IIT Hyderabad: Energiematerialien und Förderanträge."],
+        ["2024", "Gastforschung, Harish-Chandra Research Institute: analytische Vielteilchenmethoden für korrelierte Systeme."],
+        ["2017", "Gaststudium, Physical Research Laboratory: Höhe der planetaren Grenzschicht aus Atmosphärendaten mit MATLAB."],
+        ["2016", "SAFAR-Emissionskampagne, Ahmedabad: Feldteam von 18 Personen geleitet, ausgezeichnet mit dem Best Performance Award."],
+        ["2015 – 2019", "Mitgründung eines Modedesign-Start-ups: Kundenarbeit, Marktanalyse und Strategie."]
+      ],
       cv_title: "Der vollständige Lebenslauf, einen Scan entfernt",
       cv_text: "Code mit der Handykamera scannen oder dem Link folgen. Den Lebenslauf gibt es auf Deutsch und Englisch, und er lässt sich sauber als PDF drucken.",
       footer: "Reines HTML, CSS und JavaScript. Keine Tracker, keine Cookies.",
@@ -55,7 +134,8 @@
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         entry.target.classList.add("in");
-        if (entry.target.classList.contains("stat")) countUp(entry.target.querySelector(".num"));
+        var num = entry.target.querySelector(".num");
+        if (num) countUp(num);
         observer.unobserve(entry.target);
       });
     }, { threshold: 0.15 });
@@ -64,6 +144,13 @@
     node.classList.add("reveal");
     if (delay) node.style.setProperty("--d", delay + "s");
     if (observer) observer.observe(node); else node.classList.add("in");
+  }
+
+  function part(label, text, cls) {
+    var p = el("p", cls);
+    p.appendChild(el("span", "tag", label));
+    p.appendChild(document.createTextNode(text));
+    return p;
   }
 
   function render() {
@@ -77,6 +164,24 @@
     $("location").textContent = c.location;
     $("summary").textContent = c.summary;
     $("languages").textContent = c.labels.languages + ": " + c.languages;
+
+    var tiles = $("tiles");
+    tiles.replaceChildren();
+    t.tiles.forEach(function (tile, i) {
+      var box = el("article", "tile" + (tile.wide ? " wide" : ""));
+      var big = el("p", "big");
+      var num = el("span", "num", String(tile.n));
+      num.dataset.count = tile.n;
+      big.appendChild(num);
+      if (tile.suffix) big.appendChild(el("span", "suffix", tile.suffix));
+      box.appendChild(big);
+      box.appendChild(el("h3", "", tile.x));
+      box.appendChild(part(t.y, tile.y, "measure"));
+      box.appendChild(part(t.z, tile.z, "doing"));
+      tiles.appendChild(box);
+      watch(box, (i % 3) * 0.08);
+      glow(box);
+    });
 
     var projects = $("projects");
     projects.replaceChildren();
@@ -94,7 +199,7 @@
       card.appendChild(el("p", "", p.text));
       projects.appendChild(card);
       watch(card, (i % 3) * 0.08);
-      tilt(card);
+      glow(card, true);
     });
 
     var timeline = $("timeline");
@@ -104,9 +209,21 @@
       li.appendChild(el("span", "period", x.period));
       li.appendChild(el("h3", "", x.role));
       li.appendChild(el("p", "org", x.org));
-      li.appendChild(el("p", "point", x.points[0]));
+      var ul = el("ul", "points");
+      x.points.forEach(function (p) { ul.appendChild(el("li", "", p)); });
+      li.appendChild(ul);
       timeline.appendChild(li);
       watch(li);
+    });
+
+    var stops = $("stops");
+    stops.replaceChildren();
+    t.stops.forEach(function (s, i) {
+      var li = el("li");
+      li.appendChild(el("span", "period", s[0]));
+      li.appendChild(el("p", "", s[1]));
+      stops.appendChild(li);
+      watch(li, (i % 3) * 0.08);
     });
 
     var skills = $("skill-list");
@@ -137,7 +254,9 @@
   $("lang").addEventListener("click", function () {
     lang = lang === "en" ? "de" : "en";
     try { localStorage.setItem("lang", lang); } catch (err) { /* private mode */ }
-    render();
+    // Cross-fade the whole page between languages where the browser can.
+    if (!reduced && document.startViewTransition) document.startViewTransition(render);
+    else render();
   });
 
   /* ---------- Small animations ---------- */
@@ -168,30 +287,23 @@
     })(start);
   }
 
-  function tilt(card) {
+  // A soft light follows the pointer across a tile or card; cards also tilt.
+  function glow(box, tilt) {
     if (reduced) return;
-    card.addEventListener("pointermove", function (ev) {
-      var r = card.getBoundingClientRect();
+    box.addEventListener("pointermove", function (ev) {
+      var r = box.getBoundingClientRect();
       var x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
-      card.style.setProperty("--ry", ((x - 0.5) * 6).toFixed(2) + "deg");
-      card.style.setProperty("--rx", ((0.5 - y) * 6).toFixed(2) + "deg");
-      card.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
-      card.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      box.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+      box.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      if (!tilt) return;
+      box.style.setProperty("--ry", ((x - 0.5) * 6).toFixed(2) + "deg");
+      box.style.setProperty("--rx", ((0.5 - y) * 6).toFixed(2) + "deg");
     });
-    card.addEventListener("pointerleave", function () {
-      card.style.setProperty("--ry", "0deg");
-      card.style.setProperty("--rx", "0deg");
+    box.addEventListener("pointerleave", function () {
+      box.style.setProperty("--ry", "0deg");
+      box.style.setProperty("--rx", "0deg");
     });
   }
-
-  // The timeline's coloured line grows as the section scrolls through the viewport.
-  function timelineProgress() {
-    var r = $("timeline").getBoundingClientRect();
-    var p = (window.innerHeight * 0.75 - r.top) / r.height;
-    $("timeline").style.setProperty("--progress", Math.max(0, Math.min(1, p)).toFixed(3));
-  }
-  if (reduced) $("timeline").style.setProperty("--progress", 1);
-  else window.addEventListener("scroll", timelineProgress, { passive: true });
 
   document.querySelectorAll(".reveal").forEach(function (n) { watch(n); });
 
@@ -200,12 +312,20 @@
   // A square lattice of spins with alternating order: neighbours point in
   // opposite directions. A slow spin wave runs through it, spins near the
   // pointer turn towards it, and a click sends out a ring that kicks each
-  // spin as it passes.
+  // spin as it passes. The temperature slider adds a random wobble to every
+  // spin until the order is gone. It is a drawing, not a simulation.
   var canvas = $("lattice"), ctx = canvas.getContext("2d");
   var W = 0, H = 0, STEP = 46, LEN = 11;
   var pointer = { x: -9999, y: -9999 };
   var rings = [];
   var running = false;
+  var heat = 0;
+
+  // Fixed pseudo-random number per lattice site, so the wobble has no pattern.
+  function rand(i, j, k) {
+    var v = Math.sin(i * 127.1 + j * 311.7 + k * 74.7) * 43758.5453;
+    return v - Math.floor(v);
+  }
 
   function resize() {
     var dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -230,6 +350,12 @@
 
         angle += 0.38 * Math.sin(0.011 * x + 0.007 * y - 1.1 * t);
 
+        if (heat > 0) {
+          var speed = 1.5 + 4 * rand(i, j, 1);
+          angle += heat * heat * Math.PI * 1.6 *
+            Math.sin(speed * t + 6.283 * rand(i, j, 2)) * (0.5 + rand(i, j, 3));
+        }
+
         for (var k = 0; k < rings.length; k++) {
           var age = t - rings[k].t;
           var dist = Math.hypot(x - rings[k].x, y - rings[k].y);
@@ -248,7 +374,7 @@
         var cx = Math.cos(angle), sy = Math.sin(angle);
         var x1 = x - cx * LEN, y1 = y - sy * LEN, x2 = x + cx * LEN, y2 = y + sy * LEN;
         ctx.strokeStyle = up ? "#ff8a5b" : "#5bc8ff";
-        ctx.globalAlpha = 0.28 + 0.6 * w;
+        ctx.globalAlpha = 0.28 + 0.6 * w + 0.15 * heat;
         ctx.beginPath();
         ctx.moveTo(x1, y1); ctx.lineTo(x2, y2);
         ctx.lineTo(x2 - cx * 5 + sy * 3.5, y2 - sy * 5 - cx * 3.5);
@@ -273,8 +399,13 @@
   });
   hero.addEventListener("pointerleave", function () { pointer.x = pointer.y = -9999; });
   hero.addEventListener("pointerdown", function (ev) {
+    if (ev.target.closest("a, button, input, label")) return;
     var r = canvas.getBoundingClientRect();
     rings.push({ x: ev.clientX - r.left, y: ev.clientY - r.top, t: performance.now() / 1000 });
+  });
+  $("heat").addEventListener("input", function (ev) {
+    heat = ev.target.value / 100;
+    if (!running) draw(performance.now());
   });
   window.addEventListener("resize", resize);
 
@@ -289,5 +420,4 @@
 
   render();
   resize();
-  timelineProgress();
 })();

@@ -10,12 +10,14 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
 
 <header class="hero" id="top">
   <canvas id="lattice" aria-hidden="true"></canvas>
   <nav class="bar" aria-label="Sections">
     <a class="mark" href="#top" aria-label="Jeel Swami, top of page">JS</a>
     <div class="nav-links">
+      <a href="#impact" data-t="nav_impact"></a>
       <a href="#work" data-t="nav_work"></a>
       <a href="#path" data-t="nav_path"></a>
       <a href="#skills" data-t="nav_skills"></a>
@@ -33,20 +35,19 @@
       <a class="btn" href="https://github.com/JeelSwami" rel="me noopener">GitHub</a>
     </div>
     <p class="hint" data-t="hint"></p>
+    <label class="heat"><span data-t="temp"></span> <input id="heat" type="range" min="0" max="100" value="0"></label>
   </div>
 </header>
 
 <main id="main">
-  <section class="stats" aria-label="Numbers">
-    <div class="stat reveal"><span class="num" data-count="8">8</span><span class="cap" data-t="stat_years"></span></div>
-    <div class="stat reveal"><span class="num" data-count="25">25</span><span class="cap" data-t="stat_pod"></span></div>
-    <div class="stat reveal"><span class="num" data-count="3">3</span><span class="cap" data-t="stat_papers"></span></div>
-    <div class="stat reveal"><span class="num" data-count="4">4</span><span class="cap" data-t="stat_langs"></span></div>
-  </section>
-
-  <section id="about" class="block">
+  <section id="about" class="block first">
     <h2 class="reveal" data-l="profile"></h2>
     <p id="summary" class="lead reveal"></p>
+  </section>
+
+  <section id="impact" class="block">
+    <h2 class="reveal" data-t="impact"></h2>
+    <div id="tiles" class="bento"></div>
   </section>
 
   <section id="work" class="block">
@@ -57,6 +58,8 @@
   <section id="path" class="block">
     <h2 class="reveal" data-l="experience"></h2>
     <ol id="timeline" class="timeline"></ol>
+    <h2 class="reveal sub" data-t="also"></h2>
+    <ul id="stops" class="stops"></ul>
   </section>
 
   <section id="skills" class="block">
