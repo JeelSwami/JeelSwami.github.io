@@ -68,14 +68,14 @@ h1 { margin: 0; font-size: clamp(2.8rem, 9vw, 6.2rem); line-height: 1; letter-sp
 .progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 5; transform-origin: left; transform: scaleX(0);
   background: linear-gradient(90deg, var(--up), var(--down)); }
 
-/* Scroll-driven animations: the bar follows the page, the timeline line
+/* Scroll-driven animations: the bar follows the page, the career path line
    follows its own passage through the viewport. Browsers without support
    show no bar and a full line. */
 @keyframes grow-x { to { transform: scaleX(1); } }
 @keyframes grow-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 @supports (animation-timeline: view()) {
   .progress { animation: grow-x linear both; animation-timeline: scroll(root); }
-  .timeline::after { animation: grow-y linear both; animation-timeline: view(); animation-range: entry 20% exit 60%; }
+  .path::after { animation: grow-y linear both; animation-timeline: view(); animation-range: entry 20% exit 60%; }
 }
 
 /* Sections */
@@ -128,25 +128,23 @@ h2 {
 .card h3 a::after { content: " ↗"; color: var(--down); }
 .card p { margin: 0; color: var(--muted); font-size: .95rem; }
 
-.timeline { list-style: none; margin: 0; padding: 0 0 0 1.8rem; position: relative; }
-.timeline::before { content: ""; position: absolute; left: .3rem; top: .4rem; bottom: .4rem; width: 2px; background: var(--line); }
-.timeline::after {
-  content: ""; position: absolute; left: .3rem; top: .4rem; bottom: .4rem; width: 2px;
-  background: linear-gradient(var(--up), var(--down)); transform-origin: top;
+/* Career path: entries alternate left and right of a centre line */
+.path { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 1.2rem; }
+.path::before, .path::after { content: ""; position: absolute; left: 50%; top: .5rem; bottom: .5rem; width: 2px; margin-left: -1px; background: var(--line); }
+.path::after { background: linear-gradient(var(--up), var(--down)); transform-origin: top; }
+.path > li { position: relative; width: calc(50% - 2.2rem); background: var(--panel); border: 1px solid var(--line); border-radius: 1.2rem; padding: 1.2rem 1.4rem; }
+.path > li:nth-child(even) { margin-left: auto; }
+.path > li::before {
+  content: ""; position: absolute; top: 1.5rem; right: calc(-2.2rem - .45rem); width: .9rem; height: .9rem; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--up); z-index: 1;
 }
-.timeline li { position: relative; padding-bottom: 2rem; }
-.timeline li::before {
-  content: ""; position: absolute; left: -1.86rem; top: .45rem; width: .75rem; height: .75rem; border-radius: 50%;
-  background: var(--bg); border: 2px solid var(--down); z-index: 1;
-}
-.timeline .period { font: .82rem ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--down); }
-.timeline h3 { margin: .15rem 0 0; font-size: 1.15rem; }
-.timeline .org { margin: 0; color: var(--muted); font-size: .95rem; }
-.points { margin: .6rem 0 0; padding-left: 1.1rem; max-width: 46rem; display: grid; gap: .4rem; }
-.points li { padding: 0; }
-.points li::before { content: none; }
+.path > li:nth-child(even)::before { right: auto; left: calc(-2.2rem - .45rem); border-color: var(--down); }
+.path .period { font: .82rem ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--down); }
+.path h3 { margin: .15rem 0 0; font-size: 1.15rem; }
+.path .org { margin: .1rem 0 0; color: var(--muted); font-size: .9rem; }
+.path .point { margin: .6rem 0 0; font-size: .95rem; }
+.points { margin: .6rem 0 0; padding-left: 1.1rem; display: grid; gap: .4rem; font-size: .95rem; color: var(--muted); }
 .points li::marker { color: var(--up); }
-.timeline .point { margin: .6rem 0 0; max-width: 46rem; }
 
 .prizes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.1rem; }
 .prizes li { background: var(--panel); border: 1px solid var(--line); border-top: 2px solid var(--up); border-radius: 0 0 1rem 1rem; padding: 1.1rem 1.3rem; }
@@ -185,6 +183,9 @@ footer p { margin: 0; }
   .nav-links { display: none; }
   .lang { margin-left: auto; }
   .bento { grid-template-columns: 1fr; }
+  .path::before, .path::after { left: .45rem; }
+  .path > li, .path > li:nth-child(even) { width: auto; margin-left: 1.8rem; }
+  .path > li::before, .path > li:nth-child(even)::before { right: auto; left: -1.8rem; }
   .tile.wide { grid-column: auto; }
   .skills { grid-template-columns: 1fr; gap: .2rem; }
   .skills dd { margin-bottom: .9rem; }
@@ -195,7 +196,7 @@ footer p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .qr img, .progress, .timeline::after { animation: none; }
+  .qr img, .progress, .path::after { animation: none; }
   .progress { display: none; }
   .card, .btn, .role { transition: none; }
 }
