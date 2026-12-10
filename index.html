@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Jeel Swami | Physicist, LLM evaluation, scientific computing</title>
+<meta name="description" content="Profile of Dr. Jeel Swami, condensed matter physicist working on LLM evaluation, scientific computing on HPC and empirical machine learning.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <canvas id="lattice" aria-hidden="true"></canvas>
+  <nav class="bar" aria-label="Sections">
+    <a class="mark" href="#top" aria-label="Jeel Swami, top of page">JS</a>
+    <div class="nav-links">
+      <a href="#work" data-t="nav_work"></a>
+      <a href="#path" data-t="nav_path"></a>
+      <a href="#skills" data-t="nav_skills"></a>
+      <a href="#cv" data-t="nav_cv"></a>
+    </div>
+    <button id="lang" type="button" class="lang"></button>
+  </nav>
+
+  <div class="hero-text">
+    <p class="eyebrow" id="location"></p>
+    <h1 id="name"></h1>
+    <p class="roles"><span data-t="role_prefix"></span> <span id="role" class="role"></span></p>
+    <div class="cta">
+      <a class="btn solid" href="https://jeelswami.github.io/cloud-resume/" data-t="cta_cv"></a>
+      <a class="btn" href="https://github.com/JeelSwami" rel="me noopener">GitHub</a>
+    </div>
+    <p class="hint" data-t="hint"></p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="stats" aria-label="Numbers">
+    <div class="stat reveal"><span class="num" data-count="8">8</span><span class="cap" data-t="stat_years"></span></div>
+    <div class="stat reveal"><span class="num" data-count="25">25</span><span class="cap" data-t="stat_pod"></span></div>
+    <div class="stat reveal"><span class="num" data-count="3">3</span><span class="cap" data-t="stat_papers"></span></div>
+    <div class="stat reveal"><span class="num" data-count="4">4</span><span class="cap" data-t="stat_langs"></span></div>
+  </section>
+
+  <section id="about" class="block">
+    <h2 class="reveal" data-l="profile"></h2>
+    <p id="summary" class="lead reveal"></p>
+  </section>
+
+  <section id="work" class="block">
+    <h2 class="reveal" data-l="projects"></h2>
+    <div id="projects" class="cards"></div>
+  </section>
+
+  <section id="path" class="block">
+    <h2 class="reveal" data-l="experience"></h2>
+    <ol id="timeline" class="timeline"></ol>
+  </section>
+
+  <section id="skills" class="block">
+    <h2 class="reveal" data-l="skills"></h2>
+    <dl id="skill-list" class="skills"></dl>
+    <p id="languages" class="langs reveal"></p>
+  </section>
+
+  <section id="papers" class="block">
+    <h2 class="reveal" data-l="publications"></h2>
+    <ul id="pubs" class="pubs"></ul>
+  </section>
+
+  <section id="cv" class="block cv">
+    <div class="cv-text reveal">
+      <h2 data-t="cv_title"></h2>
+      <p data-t="cv_text"></p>
+      <a class="btn solid" href="https://jeelswami.github.io/cloud-resume/" data-t="cta_cv"></a>
+    </div>
+    <a class="qr reveal" href="https://jeelswami.github.io/cloud-resume/">
+      <img src="assets/qr-cv.svg" width="220" height="220" alt="QR code that opens the CV at jeelswami.github.io/cloud-resume">
+      <span>jeelswami.github.io/cloud-resume</span>
+    </a>
+  </section>
+</main>
+
+<footer>
+  <p data-t="footer"></p>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
