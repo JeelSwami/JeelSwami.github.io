@@ -93,7 +93,7 @@ window.CONTENT = {
    },
    {
     "text": "Swami, J., Dixit, A., Tiwari, B. (2019). Effect of magnetic ordering on phonon Raman spectra in magnetic systems. In Advances in Spectroscopy: Molecules to Materials (NCASMM 2018). Springer Singapore.",
-    "url": ""
+    "url": "https://doi.org/10.1007/978-981-15-0202-6_21"
    }
   ],
   "skills": [
@@ -229,7 +229,7 @@ window.CONTENT = {
    },
    {
     "text": "Swami, J., Dixit, A., Tiwari, B. (2019). Effect of magnetic ordering on phonon Raman spectra in magnetic systems. In Advances in Spectroscopy: Molecules to Materials (NCASMM 2018). Springer Singapore.",
-    "url": ""
+    "url": "https://doi.org/10.1007/978-981-15-0202-6_21"
    }
   ],
   "skills": [
