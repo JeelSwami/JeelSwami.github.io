@@ -6,19 +6,19 @@
   // was done to get there. Every number comes from the CV or a project README.
   var UI = {
     en: {
-      nav_journey: "Path", nav_impact: "Impact", nav_work: "Projects", nav_skills: "Skills", nav_cv: "CV",
+      nav_journey: "Path", nav_impact: "Results", nav_work: "Projects", nav_skills: "Skills", nav_cv: "CV",
       role_prefix: "Physicist (PhD) working on",
       roles: ["LLM evaluation", "scientific computing on HPC", "empirical machine learning"],
       cta_cv: "Read the full CV",
-      hint: "The background is a lattice of spins with alternating order, the kind of magnet I modelled in my PhD. Move the pointer to turn them, click to send a wave, or raise the temperature until the order melts.",
+      hint: "The background is a lattice of spins with alternating order, the kind of magnet I modelled in my PhD. Move the pointer and the spins turn toward it. A click sends a wave through them, and the slider heats the lattice until the order melts.",
       temp: "Temperature",
-      impact: "Impact",
+      impact: "Selected results",
       x: "Result", y: "Measured by", z: "By doing",
       tiles: [
         { n: 25, wide: true,
-          x: "Rose from subject-matter expert to pod lead at Mercor",
-          y: "2 promotions in 3 months, a pod of 25 scientists",
-          z: "Evaluated each step of frontier language models' reasoning on research-level physics and documented every review against fixed criteria." },
+          x: "Evaluated how frontier language models reason on research-level physics",
+          y: "Promoted twice in three months, to lead of a pod of 25 scientists",
+          z: "Assessed each step of the reasoning as well as the final answer, and documented every evaluation in a structured review against fixed criteria." },
         { n: 12,
           x: "Brought new experts to independent output",
           y: "12 experts onboarded",
@@ -38,21 +38,21 @@
         { n: 42, suffix: "/45", wide: true,
           x: "Built German question answering over DFG and ERC documents with a measured error rate",
           y: "Right passage in the top five for 42 of 45 questions, 0 of 50 answers with an unsupported claim",
-          z: "Multilingual vector search, answers with cited passages, 50 test questions." },
+          z: "Multilingual vector search with cited answers, tested on 50 questions." },
         { n: 30,
           x: "Set up community science centres across Gujarat",
           y: "A team of 30",
-          z: "Led the team, drafted the agreements, managed budget and equipment." }
+          z: "Drafted the agreements and managed budget and equipment for the team I led." }
       ],
       journey: "Path",
       phases: [
         ["2026", "Team lead and AI researcher", "", 0],
         ["2024 – 2026", "Postdoc in Germany", "On a university fellowship.", 1],
-        ["2024", "Research visits across India", "Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and molecular dynamics for R&D companies at the Indian Institute of Science."],
+        ["2024", "Research visits across India", "Three short stays around the end of the doctorate. Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and at the Indian Institute of Science molecular dynamics of friction and wear alongside consulting for R&D companies."],
         ["2022 – 2023", "Teaching and science outreach", "As project officer I led a team of 30 that set up science centres in schools across Gujarat and trained teachers.", 3],
-        ["2018 – 2024", "Doctorate at IITRAM", "Thesis on the electronic and magnetic properties of chromium-based perovskites, graded Excellent (9.54 of 10), with collaboration visits to IIT Jodhpur.", 2],
-        ["2015 – 2019", "Founder on the side", "Co-founded a fashion design startup in Ahmedabad: client work, budgets and inventory, exhibitions and fashion shows."],
-        ["2013 – 2018", "Physics at Gujarat University", "BSc with distinction and MSc, both in physics. First density functional theory project on phonons in iridium and rhodium, a visiting stay at the Physical Research Laboratory on atmospheric data, and the SAFAR emission campaign, where I led a field team of 18 and received the Best Performance Award."]
+        ["2018 – 2024", "Doctorate at IITRAM", "Thesis on the electronic and magnetic properties of chromium-based perovskites, graded Excellent (9.54 of 10). Part of the experimental work was done with collaborators at IIT Jodhpur.", 2],
+        ["2015 – 2019", "Founder on the side", "Co-founded a fashion design startup in Ahmedabad while studying. I handled clients, budgets and inventory, and showed the designs at exhibitions and fashion shows."],
+        ["2013 – 2018", "Physics at Gujarat University", "BSc with distinction and MSc, both in physics. The master's project was my first density functional theory work, on phonons in iridium and rhodium. In these years I also worked on atmospheric data as a visiting student at the Physical Research Laboratory and led a field team of 18 in the SAFAR emission campaign, for which I received the Best Performance Award."]
       ],
       awards: "Awards",
       prizes: [
@@ -62,25 +62,25 @@
         ["2016", "Best Performance Award, SAFAR emission inventory campaign", "Indian Institute of Tropical Meteorology, Pune, and Indian Institute of Public Health, Gandhinagar"],
         ["2015", "Minaxi Lalit Science Award, first position", "Gujarat Science Academy"]
       ],
-      cv_title: "The full CV, one scan away",
-      cv_text: "Scan the code with a phone camera, or follow the link. The CV is available in English and German and prints cleanly to PDF.",
-      footer: "Plain HTML, CSS and JavaScript. No trackers, no cookies.",
+      cv_title: "The full CV",
+      cv_text: "Scan the code with a phone camera or follow the link. The CV is in English and German and can be printed as a PDF.",
+      footer: "Plain HTML, CSS and JavaScript, without trackers or cookies.",
       switch_to: "Deutsch", switch_label: "Diese Seite auf Deutsch lesen"
     },
     de: {
-      nav_journey: "Werdegang", nav_impact: "Wirkung", nav_work: "Projekte", nav_skills: "Kenntnisse", nav_cv: "Lebenslauf",
+      nav_journey: "Werdegang", nav_impact: "Ergebnisse", nav_work: "Projekte", nav_skills: "Kenntnisse", nav_cv: "Lebenslauf",
       role_prefix: "Physik (Dr.), Schwerpunkte:",
       roles: ["LLM-Evaluation", "wissenschaftliches Rechnen auf HPC", "empirisches maschinelles Lernen"],
       cta_cv: "Zum vollständigen Lebenslauf",
-      hint: "Der Hintergrund ist ein Gitter aus Spins mit wechselnder Ordnung, wie in den Magneten, die ich in meiner Promotion modelliert habe. Der Zeiger dreht sie, ein Klick löst eine Welle aus, und mit steigender Temperatur schmilzt die Ordnung.",
+      hint: "Der Hintergrund ist ein Gitter aus Spins mit wechselnder Ordnung, wie in den Magneten, die ich in meiner Promotion modelliert habe. Die Spins drehen sich zum Zeiger hin. Ein Klick schickt eine Welle durch das Gitter, und der Regler heizt es auf, bis die Ordnung schmilzt.",
       temp: "Temperatur",
-      impact: "Wirkung",
+      impact: "Ausgewählte Ergebnisse",
       x: "Ergebnis", y: "Gemessen an", z: "Durch",
       tiles: [
         { n: 25, wide: true,
-          x: "Bei Mercor von der Fachexpertise zur Leitung eines Teams aufgestiegen",
-          y: "2 Beförderungen in 3 Monaten, ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern",
-          z: "Jeden Argumentationsschritt führender Sprachmodelle an Physikaufgaben auf Forschungsniveau bewertet und nach festen Kriterien dokumentiert." },
+          x: "Bewertet, wie führende Sprachmodelle bei Physikaufgaben auf Forschungsniveau argumentieren",
+          y: "Zwei Beförderungen in drei Monaten, bis zur Leitung eines Teams von 25 Wissenschaftlerinnen und Wissenschaftlern",
+          z: "Jeden Schritt der Argumentation und das Endergebnis geprüft und jede Bewertung in einem strukturierten Gutachten nach festen Kriterien dokumentiert." },
         { n: 12,
           x: "Neue Fachleute bis zur selbstständigen Arbeit eingearbeitet",
           y: "12 eingearbeitete Fachleute",
@@ -100,21 +100,21 @@
         { n: 42, suffix: "/45", wide: true,
           x: "Deutsches Frage-Antwort-System über DFG- und ERC-Dokumente mit gemessener Fehlerquote gebaut",
           y: "Richtige Textstelle unter den ersten fünf Treffern bei 42 von 45 Fragen, 0 von 50 Antworten mit unbelegter Aussage",
-          z: "Mehrsprachige Vektorsuche, Antworten mit Belegstellen, 50 Testfragen." },
+          z: "Mehrsprachige Vektorsuche mit belegten Antworten, geprüft an 50 Fragen." },
         { n: 30,
           x: "Wissenschaftszentren für die Öffentlichkeit in ganz Gujarat aufgebaut",
           y: "Ein Team von 30 Personen",
-          z: "Team geleitet, Vereinbarungen entworfen, Budget und Ausstattung verwaltet." }
+          z: "Vereinbarungen entworfen sowie Budget und Ausstattung für das von mir geleitete Team verwaltet." }
       ],
       journey: "Werdegang",
       phases: [
         ["2026", "Teamleitung und KI-Forschung", "", 0],
         ["2024 – 2026", "Postdoc in Deutschland", "Mit Universitätsstipendium.", 1],
-        ["2024", "Forschungsaufenthalte in Indien", "Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und Molekulardynamik für F&E-Unternehmen am Indian Institute of Science."],
+        ["2024", "Forschungsaufenthalte in Indien", "Drei kurze Aufenthalte rund um den Abschluss der Promotion. Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und am Indian Institute of Science Molekulardynamik zu Reibung und Verschleiß sowie Beratung von F&E-Unternehmen."],
         ["2022 – 2023", "Lehre und Wissenschaftskommunikation", "Als Project Officer habe ich ein Team von 30 Personen geleitet, das Wissenschaftszentren an Schulen in ganz Gujarat aufgebaut und Lehrkräfte geschult hat.", 3],
-        ["2018 – 2024", "Promotion am IITRAM", "Dissertation zu den elektronischen und magnetischen Eigenschaften chrombasierter Perowskite, Note Excellent (9,54 von 10), mit Forschungsaufenthalten am IIT Jodhpur.", 2],
-        ["2015 – 2019", "Gründung nebenbei", "Mitgründung eines Modedesign-Start-ups in Ahmedabad: Kundenarbeit, Budget und Lager, Ausstellungen und Modenschauen."],
-        ["2013 – 2018", "Physikstudium an der Gujarat University", "Bachelor mit Auszeichnung und Master, beide in Physik. Erstes Projekt mit Dichtefunktionaltheorie zu Phononen in Iridium und Rhodium, ein Gastaufenthalt am Physical Research Laboratory zu Atmosphärendaten und die SAFAR-Emissionskampagne, in der ich ein Feldteam von 18 Personen geleitet und den Best Performance Award erhalten habe."]
+        ["2018 – 2024", "Promotion am IITRAM", "Dissertation zu den elektronischen und magnetischen Eigenschaften chrombasierter Perowskite, Note Excellent (9,54 von 10). Ein Teil der experimentellen Arbeit entstand mit Kooperationspartnern am IIT Jodhpur.", 2],
+        ["2015 – 2019", "Gründung nebenbei", "Neben dem Studium ein Modedesign-Start-up in Ahmedabad mitgegründet. Ich habe Kundschaft, Budget und Lager betreut und die Entwürfe auf Ausstellungen und Modenschauen gezeigt."],
+        ["2013 – 2018", "Physikstudium an der Gujarat University", "Bachelor mit Auszeichnung und Master, beide in Physik. Das Masterprojekt war meine erste Arbeit mit Dichtefunktionaltheorie, zu Phononen in Iridium und Rhodium. In diesen Jahren habe ich außerdem als Gaststudentin am Physical Research Laboratory mit Atmosphärendaten gearbeitet und in der SAFAR-Emissionskampagne ein Feldteam von 18 Personen geleitet, wofür ich den Best Performance Award erhalten habe."]
       ],
       awards: "Auszeichnungen",
       prizes: [
@@ -124,9 +124,9 @@
         ["2016", "Best Performance Award, SAFAR-Emissionskampagne", "Indian Institute of Tropical Meteorology, Pune, und Indian Institute of Public Health, Gandhinagar"],
         ["2015", "Minaxi Lalit Science Award, erster Platz", "Gujarat Science Academy"]
       ],
-      cv_title: "Der vollständige Lebenslauf, einen Scan entfernt",
-      cv_text: "Code mit der Handykamera scannen oder dem Link folgen. Den Lebenslauf gibt es auf Deutsch und Englisch, und er lässt sich sauber als PDF drucken.",
-      footer: "Reines HTML, CSS und JavaScript. Keine Tracker, keine Cookies.",
+      cv_title: "Der vollständige Lebenslauf",
+      cv_text: "Code mit der Handykamera scannen oder dem Link folgen. Den Lebenslauf gibt es auf Deutsch und Englisch, und er lässt sich als PDF drucken.",
+      footer: "Reines HTML, CSS und JavaScript, ohne Tracker und ohne Cookies.",
       switch_to: "English", switch_label: "Read this page in English"
     }
   };
