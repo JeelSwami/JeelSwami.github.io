@@ -8,7 +8,7 @@
     en: {
       nav_journey: "Path", nav_impact: "Results", nav_work: "Projects", nav_skills: "Skills", nav_cv: "CV",
       role_prefix: "Physicist (PhD) working on",
-      roles: ["LLM evaluation", "scientific computing on HPC", "empirical machine learning"],
+      roles: ["cloud and AI", "LLM evaluation", "scientific computing on HPC"],
       cta_cv: "Read the full CV",
       hint: "The background is a lattice of spins with alternating order, the kind of magnet I modelled in my PhD. Move the pointer and the spins turn toward it. A click sends a wave through them, and the slider heats the lattice until the order melts.",
       temp: "Temperature",
@@ -90,7 +90,7 @@
     de: {
       nav_journey: "Werdegang", nav_impact: "Ergebnisse", nav_work: "Projekte", nav_skills: "Kenntnisse", nav_cv: "Lebenslauf",
       role_prefix: "Physik (Dr.), Schwerpunkte:",
-      roles: ["LLM-Evaluation", "wissenschaftliches Rechnen auf HPC", "empirisches maschinelles Lernen"],
+      roles: ["Cloud und KI", "LLM-Evaluation", "wissenschaftliches Rechnen auf HPC"],
       cta_cv: "Zum vollständigen Lebenslauf",
       hint: "Der Hintergrund ist ein Gitter aus Spins mit wechselnder Ordnung, wie in den Magneten, die ich in meiner Promotion modelliert habe. Die Spins drehen sich zum Zeiger hin. Ein Klick schickt eine Welle durch das Gitter, und der Regler heizt es auf, bis die Ordnung schmilzt.",
       temp: "Temperatur",

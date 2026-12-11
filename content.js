@@ -2,7 +2,7 @@
 window.CONTENT = {
  "en": {
   "name": "Dr. Jeel Swami",
-  "title": "Physicist (PhD) | LLM evaluation, scientific computing on HPC, empirical machine learning",
+  "title": "Physicist (PhD) | Cloud and AI, LLM evaluation, scientific computing on HPC",
   "location": "Duisburg, Germany",
   "summary": "Condensed matter physicist (PhD 2024) moving into cloud and AI. Eight years of computational research: large first-principles simulation campaigns on SLURM clusters, workflow automation with full provenance in Python, laboratory validation of the predictions, and supervised models for materials property prediction. From June to November 2026 I led a pod of 25 scientists at Mercor who produced and reviewed research-level physics material for training and evaluating frontier language models, and I evaluated where those models' reasoning breaks. From January 2027 I'm in a full-time course in AWS cloud computing and AI at WBS Coding School. Three first-author papers and an invited conference talk.",
   "experience": [
@@ -143,7 +143,7 @@ window.CONTENT = {
  },
  "de": {
   "name": "Dr. Jeel Swami",
-  "title": "Physik (Dr.) | LLM-Evaluation, wissenschaftliches Rechnen auf HPC, empirisches maschinelles Lernen",
+  "title": "Physik (Dr.) | Cloud und KI, LLM-Evaluation, wissenschaftliches Rechnen auf HPC",
   "location": "Duisburg, Deutschland",
   "summary": "Promotion in der Physik der kondensierten Materie (2024), jetzt auf dem Weg in Richtung Cloud und KI. Acht Jahre rechnergestützte Forschung: große First-Principles-Simulationskampagnen auf SLURM-Clustern, Workflow-Automatisierung in Python mit lückenloser Provenienz, Überprüfung der Vorhersagen im Labor und überwachte Modelle zur Vorhersage von Materialeigenschaften. Von Juni bis November 2026 habe ich bei Mercor ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern geleitet, das Physikmaterial auf Forschungsniveau für Training und Evaluation führender Sprachmodelle erstellt und geprüft hat, und ich habe untersucht, an welcher Stelle die Argumentation dieser Modelle bricht. Ab Januar 2027 absolviere ich an der WBS Coding School eine Vollzeit-Weiterbildung zur IT-Fachkraft für AWS Cloud Computing & AI. Drei Publikationen in Erstautorschaft und ein eingeladener Konferenzvortrag.",
   "experience": [
