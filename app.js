@@ -46,6 +46,7 @@
       ],
       journey: "Path",
       phases: [
+        ["01/2027 – 07/2027", "Cloud and AI training", "On 11 January 2027 I start the six-month course IT-Fachkraft für AWS Cloud Computing & AI (IT specialist for AWS cloud computing and AI) at WBS Coding School. It ends on 5 July 2027."],
         ["2026", "Team lead and AI researcher", "Mercor's review of the year placed me in the top 3% of its experts worldwide and the top 2% in Germany.", 0],
         ["2024 – 2026", "Postdoc in Germany", "On a university fellowship.", 1],
         ["2024", "Research visits across India", "Three short stays around the end of the doctorate. Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and at the Indian Institute of Science molecular dynamics of friction and wear alongside consulting for R&D companies."],
@@ -53,6 +54,15 @@
         ["2018 – 2024", "Doctorate at IITRAM", "Thesis on the electronic and magnetic properties of chromium-based perovskites, graded Excellent (9.54 of 10). Part of the experimental work was done with collaborators at IIT Jodhpur.", 2],
         ["2015 – 2019", "Founder on the side", "Co-founded a fashion design startup in Ahmedabad while studying. I handled clients, budgets and inventory, and showed the designs at exhibitions and fashion shows."],
         ["2013 – 2018", "Physics at Gujarat University", "BSc with distinction and MSc, both in physics. The master's project was my first density functional theory work, on phonons in iridium and rhodium. In these years I also worked on atmospheric data as a visiting student at the Physical Research Laboratory and led a field team of 18 in the SAFAR emission campaign, for which I received the Best Performance Award."]
+      ],
+      certs: "Certifications",
+      certs_note: "Planned as part of the WBS Coding School course in 2027. None of these is earned yet.",
+      cert_list: [
+        ["Planned, external exam", "Linux Essentials", "Linux Professional Institute"],
+        ["Planned, external exam", "AWS Certified Cloud Practitioner", "AWS re/Start"],
+        ["Planned", "Final certificate", "WBS Coding School"],
+        ["Optional", "PCEP, Certified Entry-Level Python Programmer", "Python Institute"],
+        ["Optional", "AWS Certified AI Practitioner", "Amazon Web Services"]
       ],
       awards: "Awards",
       prizes: [
@@ -109,6 +119,7 @@
       ],
       journey: "Werdegang",
       phases: [
+        ["01/2027 – 07/2027", "Weiterbildung in Cloud und KI", "Am 11. Januar 2027 beginne ich an der WBS Coding School die sechsmonatige Weiterbildung zur IT-Fachkraft für AWS Cloud Computing & AI. Sie endet am 5. Juli 2027."],
         ["2026", "Teamleitung und KI-Forschung", "In der Jahresauswertung von Mercor lag ich unter den besten 3 % der Fachleute weltweit und den besten 2 % in Deutschland.", 0],
         ["2024 – 2026", "Postdoc in Deutschland", "Mit Universitätsstipendium.", 1],
         ["2024", "Forschungsaufenthalte in Indien", "Drei kurze Aufenthalte rund um den Abschluss der Promotion. Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und am Indian Institute of Science Molekulardynamik zu Reibung und Verschleiß sowie Beratung von F&E-Unternehmen."],
@@ -116,6 +127,15 @@
         ["2018 – 2024", "Promotion am IITRAM", "Dissertation zu den elektronischen und magnetischen Eigenschaften chrombasierter Perowskite, Note Excellent (9,54 von 10). Ein Teil der experimentellen Arbeit entstand mit Kooperationspartnern am IIT Jodhpur.", 2],
         ["2015 – 2019", "Gründung nebenbei", "Neben dem Studium ein Modedesign-Start-up in Ahmedabad mitgegründet. Ich habe Kundschaft, Budget und Lager betreut und die Entwürfe auf Ausstellungen und Modenschauen gezeigt."],
         ["2013 – 2018", "Physikstudium an der Gujarat University", "Bachelor mit Auszeichnung und Master, beide in Physik. Das Masterprojekt war meine erste Arbeit mit Dichtefunktionaltheorie, zu Phononen in Iridium und Rhodium. In diesen Jahren habe ich außerdem als Gaststudentin am Physical Research Laboratory mit Atmosphärendaten gearbeitet und in der SAFAR-Emissionskampagne ein Feldteam von 18 Personen geleitet, wofür ich den Best Performance Award erhalten habe."]
+      ],
+      certs: "Zertifizierungen",
+      certs_note: "Geplant im Rahmen der Weiterbildung an der WBS Coding School 2027. Noch keine davon ist abgelegt.",
+      cert_list: [
+        ["Geplant, externe Prüfung", "Linux Essentials", "Linux Professional Institute"],
+        ["Geplant, externe Prüfung", "AWS Certified Cloud Practitioner", "AWS re/Start"],
+        ["Geplant", "Abschlusszertifikat", "WBS Coding School"],
+        ["Optional", "PCEP, Certified Entry-Level Python Programmer", "Python Institute"],
+        ["Optional", "AWS Certified AI Practitioner", "Amazon Web Services"]
       ],
       awards: "Auszeichnungen",
       prizes: [
@@ -242,15 +262,17 @@
       watch(li);
     });
 
-    var prizes = $("prizes");
-    prizes.replaceChildren();
-    t.prizes.forEach(function (pz, i) {
-      var li = el("li");
-      li.appendChild(el("span", "period", pz[0]));
-      li.appendChild(el("h3", "", pz[1]));
-      li.appendChild(el("p", "", pz[2]));
-      prizes.appendChild(li);
-      watch(li, (i % 3) * 0.08);
+    [["prizes", t.prizes], ["certs-list", t.cert_list]].forEach(function (pair) {
+      var list = $(pair[0]);
+      list.replaceChildren();
+      pair[1].forEach(function (pz, i) {
+        var li = el("li");
+        li.appendChild(el("span", "period", pz[0]));
+        li.appendChild(el("h3", "", pz[1]));
+        li.appendChild(el("p", "", pz[2]));
+        list.appendChild(li);
+        watch(li, (i % 3) * 0.08);
+      });
     });
 
     var skills = $("skill-list");

@@ -4,7 +4,7 @@ My profile page, live at https://jeelswami.github.io/.
 
 The background is a lattice of spins with alternating order, drawn on a canvas. The spins turn toward the pointer, a click sends a wave through them, and a slider adds thermal wobble until the order is gone. It's a drawing, not a simulation. Visitors who prefer reduced motion get a still frame.
 
-Below the lattice the page gives a career path, selected results, projects, skills, publications and awards. It's plain HTML, CSS and JavaScript with no build step and no third-party requests, in English and German.
+Below the lattice the page gives a career path, selected results, projects, skills, publications, awards and planned certifications. It's plain HTML, CSS and JavaScript with no build step and no third-party requests, in English and German.
 
 ## Files
 
