@@ -46,7 +46,7 @@
       ],
       journey: "Path",
       phases: [
-        ["2026", "Team lead and AI researcher", "", 0],
+        ["2026", "Team lead and AI researcher", "Mercor's review of the year placed me in the top 3% of its experts worldwide and the top 2% in Germany.", 0],
         ["2024 – 2026", "Postdoc in Germany", "On a university fellowship.", 1],
         ["2024", "Research visits across India", "Three short stays around the end of the doctorate. Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and at the Indian Institute of Science molecular dynamics of friction and wear alongside consulting for R&D companies."],
         ["2022 – 2023", "Teaching and science outreach", "As project officer I led a team of 30 that set up science centres in schools across Gujarat and trained teachers.", 3],
@@ -56,6 +56,7 @@
       ],
       awards: "Awards",
       prizes: [
+        ["2026", "Top 3% of experts worldwide, top 2% in Germany", "Mercor year-end review, among paid experts in the life, physical and social sciences"],
         ["2024", "University Fellowship", "University of Duisburg-Essen"],
         ["2022", "First place, Winter School on Electronic Structure and Molecular Dynamics Simulations", "Kathmandu University"],
         ["2018 – 2021", "Government of India Institute Fellowship", "Doctoral fellowship at IITRAM"],
@@ -108,7 +109,7 @@
       ],
       journey: "Werdegang",
       phases: [
-        ["2026", "Teamleitung und KI-Forschung", "", 0],
+        ["2026", "Teamleitung und KI-Forschung", "In der Jahresauswertung von Mercor lag ich unter den besten 3 % der Fachleute weltweit und den besten 2 % in Deutschland.", 0],
         ["2024 – 2026", "Postdoc in Deutschland", "Mit Universitätsstipendium.", 1],
         ["2024", "Forschungsaufenthalte in Indien", "Drei kurze Aufenthalte rund um den Abschluss der Promotion. Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und am Indian Institute of Science Molekulardynamik zu Reibung und Verschleiß sowie Beratung von F&E-Unternehmen."],
         ["2022 – 2023", "Lehre und Wissenschaftskommunikation", "Als Project Officer habe ich ein Team von 30 Personen geleitet, das Wissenschaftszentren an Schulen in ganz Gujarat aufgebaut und Lehrkräfte geschult hat.", 3],
@@ -118,6 +119,7 @@
       ],
       awards: "Auszeichnungen",
       prizes: [
+        ["2026", "Top 3 % der Fachleute weltweit, Top 2 % in Deutschland", "Jahresauswertung von Mercor, unter den bezahlten Fachleuten der Lebens-, Natur- und Sozialwissenschaften"],
         ["2024", "Universitätsstipendium", "Universität Duisburg-Essen"],
         ["2022", "Erster Platz, Winter School on Electronic Structure and Molecular Dynamics Simulations", "Kathmandu University"],
         ["2018 – 2021", "Institute Fellowship der indischen Regierung", "Promotionsstipendium am IITRAM"],
