@@ -72,6 +72,11 @@ window.CONTENT = {
     "text": "Traces EU research grants to organisations in North Rhine-Westphalia using the official CORDIS datasets."
    },
    {
+    "name": "wortschatz-trainer",
+    "url": "https://jeelswami.github.io/wortschatz-trainer/",
+    "text": "A free German vocabulary trainer that runs in the browser and works offline once installed. More than 1,000 cards from A1 to C2 with spaced repetition, plus 38 grammar topics and a 30-question placement test. Nouns are colour-coded by gender, and progress stays on the learner's device."
+   },
+   {
     "name": "Materials band gap prediction",
     "url": "https://github.com/JeelSwami/Materials-Band-Gap-Prediction-ML",
     "text": "Supervised pipeline on a synthetic, physically motivated dataset of 400 compounds: dataset generation, feature engineering, comparison of two model families and error analysis. The simpler model wins, and the write-up explains why."
@@ -206,6 +211,11 @@ window.CONTENT = {
     "name": "nrw-funding-dashboard",
     "url": "https://github.com/JeelSwami/nrw-funding-dashboard",
     "text": "Verfolgt EU-Forschungsförderung bis zu den Einrichtungen in Nordrhein-Westfalen, auf Grundlage der offiziellen CORDIS-Datensätze."
+   },
+   {
+    "name": "wortschatz-trainer",
+    "url": "https://jeelswami.github.io/wortschatz-trainer/",
+    "text": "Ein kostenloser Vokabeltrainer für Deutsch, der im Browser läuft und nach der Installation offline funktioniert. Über 1.000 Karten von A1 bis C2 mit verteilter Wiederholung, dazu 38 Grammatikthemen und ein Einstufungstest mit 30 Fragen. Substantive sind nach Genus farbig markiert, und der Lernstand bleibt auf dem eigenen Gerät."
    },
    {
     "name": "Vorhersage von Bandlücken",
