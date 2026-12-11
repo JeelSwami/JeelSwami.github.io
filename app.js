@@ -46,7 +46,7 @@
       ],
       journey: "Path",
       phases: [
-        ["01/2027 – 07/2027", "Cloud and AI training", "On 11 January 2027 I start the six-month course IT-Fachkraft für AWS Cloud Computing & AI (IT specialist for AWS cloud computing and AI) at WBS Coding School. It ends on 5 July 2027."],
+        ["01/2027 – 07/2027", "Cloud and AI training", "On 11 January 2027 I start the six-month course IT-Fachkraft für AWS Cloud Computing & AI (IT specialist for AWS cloud computing and AI) at WBS Coding School. It covers 1,150 teaching units (UE) and ends on 5 July 2027."],
         ["2026", "Team lead and AI researcher", "Mercor's review of the year placed me in the top 3% of its experts worldwide and the top 2% in Germany.", 0],
         ["2024 – 2026", "Postdoc in Germany", "On a university fellowship.", 1],
         ["2024", "Research visits across India", "Three short stays around the end of the doctorate. Many-body theory and Monte Carlo at the Harish-Chandra Research Institute, point defects in perovskites at IIT Hyderabad, and at the Indian Institute of Science molecular dynamics of friction and wear alongside consulting for R&D companies."],
@@ -119,7 +119,7 @@
       ],
       journey: "Werdegang",
       phases: [
-        ["01/2027 – 07/2027", "Weiterbildung in Cloud und KI", "Am 11. Januar 2027 beginne ich an der WBS Coding School die sechsmonatige Weiterbildung zur IT-Fachkraft für AWS Cloud Computing & AI. Sie endet am 5. Juli 2027."],
+        ["01/2027 – 07/2027", "Weiterbildung in Cloud und KI", "Am 11. Januar 2027 beginne ich an der WBS Coding School die sechsmonatige Weiterbildung zur IT-Fachkraft für AWS Cloud Computing & AI. Sie umfasst 1.150 Unterrichtseinheiten (UE) und endet am 5. Juli 2027."],
         ["2026", "Teamleitung und KI-Forschung", "In der Jahresauswertung von Mercor lag ich unter den besten 3 % der Fachleute weltweit und den besten 2 % in Deutschland.", 0],
         ["2024 – 2026", "Postdoc in Deutschland", "Mit Universitätsstipendium.", 1],
         ["2024", "Forschungsaufenthalte in Indien", "Drei kurze Aufenthalte rund um den Abschluss der Promotion. Vielteilchentheorie und Monte Carlo am Harish-Chandra Research Institute, Punktdefekte in Perowskiten am IIT Hyderabad und am Indian Institute of Science Molekulardynamik zu Reibung und Verschleiß sowie Beratung von F&E-Unternehmen."],
