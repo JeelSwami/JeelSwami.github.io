@@ -55,6 +55,15 @@
         ["2015 – 2019", "Founder on the side", "Co-founded a fashion design startup in Ahmedabad while studying. I handled clients, budgets and inventory, and showed the designs at exhibitions and fashion shows."],
         ["2013 – 2018", "Physics at Gujarat University", "BSc with distinction and MSc, both in physics. The master's project was my first density functional theory work, on phonons in iridium and rhodium. In these years I also worked on atmospheric data as a visiting student at the Physical Research Laboratory and led a field team of 18 in the SAFAR emission campaign, for which I received the Best Performance Award."]
       ],
+      training: "Training and workshops",
+      training_list: [
+        ["11/2026", "Introduction to Artificial Intelligence for Physicists", "ICTP Physics Without Frontiers, online course"],
+        ["09/2025", "Autumn School on Correlated Electrons (DMFT)", "Forschungszentrum Jülich"],
+        ["07/2025", "Introduction to Julia for HPC", "University of Cologne"],
+        ["06/2025", "VI-HPS Tuning Workshop TW47, performance analysis of parallel programs", "University of Duisburg-Essen"],
+        ["2025", "FAIRmat User Meeting, research data management", "Bochum"],
+        ["06/2024", "Classical and Quantum Machine Learning for Condensed Matter Physics", "ICTP, Italy"]
+      ],
       certs: "Certifications",
       certs_note: "Planned as part of the WBS Coding School course in 2027. None of these is earned yet.",
       cert_list: [
@@ -127,6 +136,15 @@
         ["2018 – 2024", "Promotion am IITRAM", "Dissertation zu den elektronischen und magnetischen Eigenschaften chrombasierter Perowskite, Note Excellent (9,54 von 10). Ein Teil der experimentellen Arbeit entstand mit Kooperationspartnern am IIT Jodhpur.", 2],
         ["2015 – 2019", "Gründung nebenbei", "Neben dem Studium ein Modedesign-Start-up in Ahmedabad mitgegründet. Ich habe Kundschaft, Budget und Lager betreut und die Entwürfe auf Ausstellungen und Modenschauen gezeigt."],
         ["2013 – 2018", "Physikstudium an der Gujarat University", "Bachelor mit Auszeichnung und Master, beide in Physik. Das Masterprojekt war meine erste Arbeit mit Dichtefunktionaltheorie, zu Phononen in Iridium und Rhodium. In diesen Jahren habe ich außerdem als Gaststudentin am Physical Research Laboratory mit Atmosphärendaten gearbeitet und in der SAFAR-Emissionskampagne ein Feldteam von 18 Personen geleitet, wofür ich den Best Performance Award erhalten habe."]
+      ],
+      training: "Weiterbildung",
+      training_list: [
+        ["11/2026", "Introduction to Artificial Intelligence for Physicists", "ICTP Physics Without Frontiers, Online-Kurs"],
+        ["09/2025", "Herbstschule Correlated Electrons (DMFT)", "Forschungszentrum Jülich"],
+        ["07/2025", "Introduction to Julia for HPC", "Universität zu Köln"],
+        ["06/2025", "VI-HPS Tuning Workshop TW47, Performanceanalyse paralleler Programme", "Universität Duisburg-Essen"],
+        ["2025", "FAIRmat User Meeting, Forschungsdatenmanagement", "Bochum"],
+        ["06/2024", "Classical and Quantum Machine Learning for Condensed Matter Physics", "ICTP, Italien"]
       ],
       certs: "Zertifizierungen",
       certs_note: "Geplant im Rahmen der Weiterbildung an der WBS Coding School 2027. Noch keine davon ist abgelegt.",
@@ -262,7 +280,7 @@
       watch(li);
     });
 
-    [["prizes", t.prizes], ["certs-list", t.cert_list]].forEach(function (pair) {
+    [["prizes", t.prizes], ["training-list", t.training_list], ["certs-list", t.cert_list]].forEach(function (pair) {
       var list = $(pair[0]);
       list.replaceChildren();
       pair[1].forEach(function (pz, i) {
